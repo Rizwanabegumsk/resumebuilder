@@ -256,7 +256,7 @@ function Login() {
 
       <aside className="login-showcase">
         <div className="login-brand">
-          Resume<span>AI.</span>
+          Resume <span>Builder</span>
         </div>
 
         <div className="login-hero">
@@ -266,10 +266,10 @@ function Login() {
             and helps you stand out in a competitive job market.
           </p>
 
-          <div className="login-feature">
+          {/* <div className="login-feature">
             <span className="login-feature-icon">✦</span>
             AI-powered resume building
-          </div>
+          </div> */}
 
           <div className="login-feature">
             <span className="login-feature-icon">✓</span>
@@ -283,7 +283,7 @@ function Login() {
         </div>
 
         <div className="login-footer">
-          © 2026 ResumeAI. Build your future.
+          © 2026 ResumeBuilder. Build your future.
         </div>
       </aside>
 
